@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "CLUSTER_HEALTH_SUMMARY",
+    "description": "Cluster-wide health summary across pods/nodes/events.",
+    "examples": [
+      "cluster health summary"
+    ],
+    "required_primitives": [
+      "CAPABILITIES",
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE",
+      "EVENTS"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "NAMESPACE_HEALTH_SUMMARY",
+    "description": "Namespace health summary for pods and warning events.",
+    "examples": [
+      "namespace health summary demo-a"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE",
+      "EVENTS"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "namespace"
+      ],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "TOP_WARNINGS_EVENTS",
+    "description": "Top warning event reasons in a time window.",
+    "examples": [
+      "top warnings events"
+    ],
+    "required_primitives": [
+      "EVENTS",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "RBAC_ACCESS_REPORT",
+    "description": "RBAC visibility/access report for diagnostic primitives.",
+    "examples": [
+      "rbac access report"
+    ],
+    "required_primitives": [
+      "CAPABILITIES"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PREREQUISITES_REPORT",
+    "description": "Cluster prerequisites report for diagnostics and memory.",
+    "examples": [
+      "prerequisites report"
+    ],
+    "required_primitives": [
+      "CAPABILITIES"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "COUNT_RESOURCE",
+    "description": "Count resources in scope.",
+    "examples": [
+      "how many pods"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "label_selector": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "field_selector": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "groupby": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "namespace",
+            "phase",
+            "label",
+            null
+          ]
+        },
+        "limit": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "LIST_RESOURCE",
+    "description": "List resources in scope.",
+    "examples": [
+      "list pods"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "label_selector": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "field_selector": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "groupby": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "namespace",
+            "phase",
+            "label",
+            null
+          ]
+        },
+        "limit": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "EXISTS_RESOURCE",
+    "description": "Check whether resource(s) exist.",
+    "examples": [
+      "do we have ingress"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "GET",
+      "RESOLVE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "label_selector": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "field_selector": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "DESCRIBE_RESOURCE",
+    "description": "Describe a resource or summarize status.",
+    "examples": [
+      "describe deployment web"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "LIST",
+      "RELATED",
+      "EVENTS"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PODS_BAD_SUMMARY",
+    "description": "Summary of bad pods by phase/reason.",
+    "examples": [
+      "pods failing summary"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "POD_DIAGNOSE",
+    "description": "Diagnose pod failures.",
+    "examples": [
+      "why pod foo crashing"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "EVENTS",
+      "LOGS",
+      "OWNER_CHAIN",
+      "RELATED",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "WORKLOAD_NOT_READY_SUMMARY",
+    "description": "Summary of not-ready workloads.",
+    "examples": [
+      "workloads not ready"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "DEPLOYMENT_ROLLOUT_STATUS",
+    "description": "Deployment rollout status and blockers.",
+    "examples": [
+      "deployment rollout status"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "EVENTS",
+      "OWNER_CHAIN",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "JOB_CRONJOB_FAILURES",
+    "description": "Job/CronJob failures summary.",
+    "examples": [
+      "job failures"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE",
+      "EVENTS"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "HPA_STATUS",
+    "description": "HorizontalPodAutoscaler status summary.",
+    "examples": [
+      "hpa status"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE",
+      "CAPABILITIES"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SERVICES_WITHOUT_ENDPOINTS",
+    "description": "Services missing endpoints/endpointslices.",
+    "examples": [
+      "services without endpoints"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SERVICE_DIAGNOSE",
+    "description": "Diagnose service connectivity/endpoints.",
+    "examples": [
+      "diagnose service web"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "LIST",
+      "AGGREGATE",
+      "EVENTS",
+      "RELATED"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "INGRESS_DIAGNOSE",
+    "description": "Diagnose ingress/backend readiness.",
+    "examples": [
+      "ingress diagnose"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "LIST",
+      "EVENTS",
+      "RELATED",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "DNS_DIAGNOSE",
+    "description": "Diagnose cluster DNS health.",
+    "examples": [
+      "dns issues"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "EVENTS",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "NETWORKPOLICY_IMPACT",
+    "description": "Summarize NetworkPolicy and possible impact.",
+    "examples": [
+      "networkpolicy impact"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "RELATED",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "LB_PENDING_DIAGNOSE",
+    "description": "Diagnose pending LoadBalancer services.",
+    "examples": [
+      "lb pending"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "LIST",
+      "EVENTS",
+      "RELATED",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PVC_PENDING_DIAGNOSE",
+    "description": "Diagnose pending PVCs.",
+    "examples": [
+      "pvc pending"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "LIST",
+      "EVENTS",
+      "RELATED",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PV_BINDING_SUMMARY",
+    "description": "PersistentVolume binding summary.",
+    "examples": [
+      "pv binding summary"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "VOLUME_MOUNT_ERRORS",
+    "description": "Volume mount related warning events.",
+    "examples": [
+      "volume mount errors"
+    ],
+    "required_primitives": [
+      "EVENTS",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "RBAC_DENIED_HELP",
+    "description": "Explain RBAC denied conditions and guidance.",
+    "examples": [
+      "rbac denied"
+    ],
+    "required_primitives": [
+      "CAPABILITIES"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "IMAGE_PULL_ERRORS",
+    "description": "Image pull error summary from pod status/events.",
+    "examples": [
+      "image pull errors"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "EVENTS",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SECRETS_INVENTORY",
+    "description": "Secret inventory metadata only.",
+    "examples": [
+      "how many secrets"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SERVICEACCOUNT_PERMISSIONS",
+    "description": "ServiceAccount visibility and permission notes.",
+    "examples": [
+      "serviceaccount permissions"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "CAPABILITIES",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "DIFF_RESOURCE",
+    "description": "Diff resource snapshots/spec.",
+    "examples": [
+      "diff deployment web"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "DIFF",
+      "SNAPSHOT"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "WHAT_CHANGED_RESOURCE",
+    "description": "Timeline + diff summary for resource changes.",
+    "examples": [
+      "what changed deployment web"
+    ],
+    "required_primitives": [
+      "MEMORY_CHECK",
+      "CAP_CHECK",
+      "RESOLVE",
+      "MEMORY_TIMELINE",
+      "DIFF",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref",
+        "name"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_n": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "CONFIG_CHANGE_SUMMARY",
+    "description": "Recent config and workload change summary.",
+    "examples": [
+      "config changes"
+    ],
+    "required_primitives": [
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "RECENT_CHANGES_FEED",
+    "description": "Recent changes feed from memory timeline.",
+    "examples": [
+      "recent changes feed"
+    ],
+    "required_primitives": [
+      "MEMORY_CHECK",
+      "MEMORY_TIMELINE",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "LOG_EXPLAIN",
+    "description": "Explain pasted logs/output.",
+    "examples": [
+      "why this logs failing"
+    ],
+    "required_primitives": [
+      "LOG_PARSE",
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "raw_text"
+      ],
+      "properties": {
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "LOG_VALIDATE_POD",
+    "description": "Validate pasted log incident against live pod.",
+    "examples": [
+      "validate this pod logs"
+    ],
+    "required_primitives": [
+      "LOG_PARSE",
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "EVENTS",
+      "LOGS",
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "raw_text"
+      ],
+      "properties": {
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "KUBECTL_OUTPUT_EXPLAIN",
+    "description": "Explain pasted kubectl output deterministically.",
+    "examples": [
+      "explain kubectl output"
+    ],
+    "required_primitives": [
+      "LOG_PARSE",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "raw_text"
+      ],
+      "properties": {
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "YAML_REVIEW",
+    "description": "Review pasted YAML for common issues.",
+    "examples": [
+      "review yaml"
+    ],
+    "required_primitives": [
+      "LOG_PARSE",
+      "CAPABILITIES",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "raw_text"
+      ],
+      "properties": {
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SEMANTIC_SEARCH",
+    "description": "Search semantic memory for related evidence.",
+    "examples": [
+      "search memory crashloop"
+    ],
+    "required_primitives": [
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "query_text"
+      ],
+      "properties": {
+        "query_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "filters": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SIMILAR_INCIDENTS",
+    "description": "Find similar incidents from memory.",
+    "examples": [
+      "similar incidents"
+    ],
+    "required_primitives": [
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "incident_text"
+      ],
+      "properties": {
+        "incident_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "filters": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "ROOT_CAUSE_PATTERNS",
+    "description": "Common root cause patterns from historical incidents.",
+    "examples": [
+      "root cause patterns"
+    ],
+    "required_primitives": [
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "since_seconds": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "RUNBOOK_SUGGEST",
+    "description": "Deterministic runbook suggestions by category/context.",
+    "examples": [
+      "suggest runbook"
+    ],
+    "required_primitives": [
+      "CAPABILITIES",
+      "MEMORY_CHECK",
+      "MEMORY_SEARCH",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "incident_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "query_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "top_k": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "DIAGNOSE_WORKLOAD",
+    "description": "Diagnose non-pod workloads.",
+    "examples": [
+      "why deployment failing"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "EVENTS",
+      "OWNER_CHAIN",
+      "RELATED",
+      "LIST"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "SERVICE_DIAGNOSE_LB_PENDING",
+    "description": "Legacy alias for LB pending diagnose.",
+    "examples": [
+      "lb pending service"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "RESOLVE",
+      "GET",
+      "EVENTS",
+      "RELATED",
+      "LIST"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "EVENT_SUMMARY",
+    "description": "Legacy event summary template.",
+    "examples": [
+      "event summary"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "EVENTS",
+      "LIST"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind_ref"
+      ],
+      "properties": {
+        "kind_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "time_window": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "NAMESPACES_WITHOUT_PODS",
+    "description": "Find namespaces without pods.",
+    "examples": [
+      "namespaces without pods"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "PODS_WITH_ANNOTATION",
+    "description": "Find pods with annotation key/value.",
+    "examples": [
+      "pods with annotation"
+    ],
+    "required_primitives": [
+      "CAP_CHECK",
+      "LIST",
+      "AGGREGATE"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "annotation_key"
+      ],
+      "properties": {
+        "annotation_key": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "annotation_value": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "namespace": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "CAPABILITIES_REPORT",
+    "description": "Legacy alias for prerequisites report.",
+    "examples": [
+      "capabilities report"
+    ],
+    "required_primitives": [
+      "CAPABILITIES"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "HOWTO_GENERIC",
+    "description": "Legacy generic how-to guidance.",
+    "examples": [
+      "how to debug"
+    ],
+    "required_primitives": [
+      "CAPABILITIES"
+    ],
+    "param_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "scope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "*",
+            "cluster",
+            "namespaced",
+            null
+          ]
+        },
+        "extras": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+]

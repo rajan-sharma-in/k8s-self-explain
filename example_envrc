@@ -1,0 +1,25 @@
+
+## local module ####
+# export LLM_SELECTOR_PROVIDER=ollama
+# export LLM_SELECTOR_ENDPOINT=http://127.0.0.1:11434
+# export LLM_SELECTOR_MODEL=phi3.5
+
+## gemeni modu le ####
+export LLM_SELECTOR_PROVIDER=gemini
+export LLM_SELECTOR_ENDPOINT=https://generativelanguage.googleapis.com/v1beta
+export LLM_SELECTOR_MODEL=gemini-2.5-flash
+export LLM_SELECTOR_API_KEY='AIz•••••••••••••••••po9FTso'
+export GEMINI_API_KEY='AI888•••••••••••••••••••••FTso'
+
+# Keep rewrite off (or configure separately)
+export LLM_REWRITE_PROVIDER=none
+export LLM_REWRITE_ENDPOINT=
+export LLM_REWRITE_MODEL=
+export LLM_REWRITE_TIMEOUT_S=1.0
+# Reliability-first profile (higher latency tolerated).
+export LLM_SELECTOR_TIMEOUT_S=30.0
+export LLM_SELECTOR_HEALTH_TIMEOUT_S=15.0
+export LLM_BUDGET_MS=120000
+export LLM_INVENTORY_BUDGET_MS=120000
+export LLM_SELECTOR_CIRCUIT_FAILURES=50
+export LLM_SELECTOR_CIRCUIT_COOLDOWN_S=2

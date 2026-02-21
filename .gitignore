@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.brain_state.json
+.DS_Store

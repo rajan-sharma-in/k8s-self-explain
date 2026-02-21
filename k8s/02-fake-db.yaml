@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fake-db
+  namespace: demo-aiops
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fake-db
+  template:
+    metadata:
+      labels:
+        app: fake-db
+    spec:
+      containers:
+        - name: fake-db
+          image: alpine/socat:1.8.0.3
+          args:
+            - "TCP-LISTEN:5432,fork,reuseaddr,keepalive"
+            - "SYSTEM:echo 'fake-db ready'"
+          ports:
+            - containerPort: 5432
+          readinessProbe:
+            tcpSocket:
+              port: 5432
+            initialDelaySeconds: 1
+            periodSeconds: 5
+          livenessProbe:
+            tcpSocket:
+              port: 5432
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: fake-db
+  namespace: demo-aiops
+spec:
+  selector:
+    app: fake-db
+  ports:
+    - name: tcp
+      port: 5432
+      targetPort: 5432
+      protocol: TCP

@@ -1,0 +1,4009 @@
+[
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0001",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "how many pods do we have?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0002",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "count pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0003",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "total pods in cluster"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0004",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "number of pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0005",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "give me pods count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0006",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "can you count pods?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0007",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "tell me count of pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0008",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "what is the total pods?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0009",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "quick count for pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0010",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Pod",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "show count for pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0011",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "how many services do we have?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0012",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "count services"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0013",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "total services in cluster"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0014",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "number of services"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0015",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "give me services count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0016",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "can you count services?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0017",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "tell me count of services"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0018",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "what is the total services?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0019",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "quick count for services"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0020",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Service",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "show count for services"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0021",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "how many namespaces do we have?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0022",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "count namespaces"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0023",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "total namespaces in cluster"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0024",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "number of namespaces"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0025",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "give me namespaces count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0026",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "can you count namespaces?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0027",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "tell me count of namespaces"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0028",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "what is the total namespaces?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0029",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "quick count for namespaces"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0030",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Namespace",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "show count for namespaces"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0031",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "how many secrets do we have?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0032",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "count secrets"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0033",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "total secrets in cluster"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0034",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "number of secrets"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0035",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "give me secrets count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0036",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "can you count secrets?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0037",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "tell me count of secrets"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0038",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "what is the total secrets?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0039",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "quick count for secrets"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0040",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Secret",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "show count for secrets"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0041",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "how many deployments do we have?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0042",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "count deployments"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0043",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "total deployments in cluster"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0044",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "number of deployments"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0045",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "give me deployments count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0046",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "can you count deployments?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0047",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "tell me count of deployments"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0048",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "what is the total deployments?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0049",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "quick count for deployments"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "inventory",
+    "id": "q-0050",
+    "notes": "",
+    "oracle_params": {
+      "kind_ref": "Deployment",
+      "namespace": "*"
+    },
+    "oracle_type": "inventory_count",
+    "text": "show count for deployments"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0051",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list pods"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0052",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0053",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "what are the pods"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0054",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "names of pods"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0055",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list all pods"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0056",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "which pods exist?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0057",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "display pods"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0058",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "enumerate pods"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0059",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list services"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0060",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show services"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0061",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "what are the services"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0062",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "names of services"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0063",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list all services"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0064",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "which services exist?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0065",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "display services"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0066",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "enumerate services"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0067",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list namespaces"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0068",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show namespaces"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0069",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "what are the namespaces"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0070",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "names of namespaces"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0071",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list all namespaces"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0072",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "which namespaces exist?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0073",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "display namespaces"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0074",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "enumerate namespaces"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0075",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list secrets"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0076",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show secrets"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0077",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "what are the secrets"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0078",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "names of secrets"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0079",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list all secrets"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0080",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "which secrets exist?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0081",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "display secrets"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0082",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "enumerate secrets"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0083",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list deployments"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0084",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show deployments"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0085",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "what are the deployments"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0086",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "names of deployments"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0087",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "list all deployments"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0088",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "which deployments exist?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0089",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "display deployments"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "inventory",
+    "id": "q-0090",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "enumerate deployments"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0091",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any pods?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0092",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "are there pods?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0093",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "is there any pods?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0094",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do pods exist?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0095",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check whether pods exists"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0096",
+    "notes": "kind=Pod",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any pods present?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0097",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any services?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0098",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "are there services?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0099",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "is there any services?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0100",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do services exist?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0101",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check whether services exists"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0102",
+    "notes": "kind=Service",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any services present?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0103",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespaces?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0104",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "are there namespaces?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0105",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "is there any namespaces?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0106",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do namespaces exist?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0107",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check whether namespaces exists"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0108",
+    "notes": "kind=Namespace",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any namespaces present?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0109",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any secrets?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0110",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "are there secrets?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0111",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "is there any secrets?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0112",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do secrets exist?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0113",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check whether secrets exists"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0114",
+    "notes": "kind=Secret",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any secrets present?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0115",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any deployments?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0116",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "are there deployments?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0117",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "is there any deployments?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0118",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do deployments exist?"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0119",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check whether deployments exists"
+  },
+  {
+    "allowed_templates": [
+      "EXISTS_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "INVENTORY_EXISTS",
+    "group": "inventory",
+    "id": "q-0120",
+    "notes": "kind=Deployment",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any deployments present?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0121",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "how many pods in error stage?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0122",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods failing"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LIST_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0123",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods not ok"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0124",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "count broken pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0125",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods in error state"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0126",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "how many failing pods"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0127",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods unhealthy count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0128",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods crashloop count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0129",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods in backoff"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0130",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "count pods with failures"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0131",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "how many pods are not ready?"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LOG_VALIDATE_POD",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0132",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pod error summary"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0133",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "count pods pending failed unknown"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0134",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "pods with imagepullbackoff count"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "PODS_BAD_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_COUNT",
+    "group": "pod-health",
+    "id": "q-0135",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pods_bad_summary",
+    "text": "oomkilled pods count"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0136",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "how many services in error stage?"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0137",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services failing"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0138",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "broken services"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0139",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services not working count"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0140",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "service unhealthy summary"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0141",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services in bad state"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0142",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "count failing services"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0143",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services error stage now"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0144",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services look broken"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "service-health",
+    "id": "q-0145",
+    "notes": "contradiction_route",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "any services failing badly?"
+  },
+  {
+    "allowed_templates": [
+      "CLUSTER_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "cluster-health",
+    "id": "q-0146",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "node_conditions",
+    "text": "cluster health summary"
+  },
+  {
+    "allowed_templates": [
+      "CLUSTER_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "cluster-health",
+    "id": "q-0147",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "node_conditions",
+    "text": "is anything not working in cluster?"
+  },
+  {
+    "allowed_templates": [
+      "CLUSTER_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "cluster-health",
+    "id": "q-0148",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "node_conditions",
+    "text": "overall cluster health"
+  },
+  {
+    "allowed_templates": [
+      "CLUSTER_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "cluster-health",
+    "id": "q-0149",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "node_conditions",
+    "text": "check cluster warnings and bad pods"
+  },
+  {
+    "allowed_templates": [
+      "CLUSTER_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "cluster-health",
+    "id": "q-0150",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "node_conditions",
+    "text": "cluster safety-net report"
+  },
+  {
+    "allowed_templates": [
+      "CLUSTER_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "cluster-health",
+    "id": "q-0151",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "node_conditions",
+    "text": "cluster status snapshot"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACE_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "namespace-health",
+    "id": "q-0152",
+    "notes": "",
+    "oracle_params": {
+      "namespace": "default"
+    },
+    "oracle_type": "pods_bad_summary",
+    "text": "namespace default health summary"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACE_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "namespace-health",
+    "id": "q-0153",
+    "notes": "",
+    "oracle_params": {
+      "namespace": "kube-system"
+    },
+    "oracle_type": "pods_bad_summary",
+    "text": "namespace kube-system health summary"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACE_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "namespace-health",
+    "id": "q-0154",
+    "notes": "",
+    "oracle_params": {
+      "namespace": "demo-aiops"
+    },
+    "oracle_type": "pods_bad_summary",
+    "text": "namespace demo-aiops health summary"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACE_HEALTH_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "namespace-health",
+    "id": "q-0155",
+    "notes": "",
+    "oracle_params": {
+      "namespace": "monitoring"
+    },
+    "oracle_type": "pods_bad_summary",
+    "text": "namespace monitoring health summary"
+  },
+  {
+    "allowed_templates": [
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0156",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "top warning events"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0157",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "show top warnings in cluster"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0158",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "warning event reasons"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0159",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "what warnings are most common?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0160",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "event warnings summary"
+  },
+  {
+    "allowed_templates": [
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0161",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "top warning reasons last hour"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0162",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "cluster warning digest"
+  },
+  {
+    "allowed_templates": [
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0163",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "warnings leaderboard"
+  },
+  {
+    "allowed_templates": [
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0164",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "recent warning events"
+  },
+  {
+    "allowed_templates": [
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "events",
+    "id": "q-0165",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "top_warning_events",
+    "text": "warn reasons now"
+  },
+  {
+    "allowed_templates": [
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0166",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "which workloads are not ready?"
+  },
+  {
+    "allowed_templates": [
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0167",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "workload readiness summary"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0168",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "deployments statefulsets daemonsets not ready"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0169",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "find not ready workloads"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0170",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "show unhealthy workloads"
+  },
+  {
+    "allowed_templates": [
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0171",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "workload readiness report"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0172",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "rollout readiness overview"
+  },
+  {
+    "allowed_templates": [
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0173",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "workloads failing readiness"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0174",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "not-ready workload count"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "WORKLOAD_NOT_READY_SUMMARY"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0175",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "workload_not_ready",
+    "text": "bad workloads list"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "JOB_CRONJOB_FAILURES"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0176",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "job and cronjob failures"
+  },
+  {
+    "allowed_templates": [
+      "DIAGNOSE_WORKLOAD",
+      "JOB_CRONJOB_FAILURES"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0177",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "failed jobs summary"
+  },
+  {
+    "allowed_templates": [
+      "JOB_CRONJOB_FAILURES"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0178",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cronjob failure report"
+  },
+  {
+    "allowed_templates": [
+      "DIAGNOSE_WORKLOAD",
+      "JOB_CRONJOB_FAILURES"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0179",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "are jobs failing?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "JOB_CRONJOB_FAILURES"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0180",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show job failures"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "JOB_CRONJOB_FAILURES"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0181",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "job warning digest"
+  },
+  {
+    "allowed_templates": [
+      "HPA_STATUS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0182",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "hpa status"
+  },
+  {
+    "allowed_templates": [
+      "HPA_STATUS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0183",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "horizontal pod autoscaler health"
+  },
+  {
+    "allowed_templates": [
+      "HPA_STATUS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0184",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show hpa scaling limits"
+  },
+  {
+    "allowed_templates": [
+      "HPA_STATUS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0185",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "hpa metrics issues"
+  },
+  {
+    "allowed_templates": [
+      "HPA_STATUS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0186",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "autoscaler status report"
+  },
+  {
+    "allowed_templates": [
+      "HPA_STATUS"
+    ],
+    "expected_intent": "HEALTH_SUMMARY",
+    "group": "workload",
+    "id": "q-0187",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "hpa summary cluster-wide"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0188",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services without endpoints"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0189",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "list services with no endpoints"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0190",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "which services have zero endpoints?"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0191",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "service endpoint gaps"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0192",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "find services missing endpoints"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0193",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "service endpoint health check"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0194",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "show svc without endpoints"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0195",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services no endpoints summary"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0196",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "endpointless services count"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "networking",
+    "id": "q-0197",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "services_without_endpoints",
+    "text": "services endpoint anomaly"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SERVICE_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0198",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "diagnose service checkout"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SERVICE_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0199",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "service diagnose payment"
+  },
+  {
+    "allowed_templates": [
+      "SERVICES_WITHOUT_ENDPOINTS",
+      "SERVICE_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0200",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "why service api not reachable?"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SERVICE_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0201",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "service troubleshoot"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SERVICE_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0202",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check service endpoint mapping"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SERVICE_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0203",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "service networking diagnosis"
+  },
+  {
+    "allowed_templates": [
+      "INGRESS_DIAGNOSE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0204",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "ingress diagnose"
+  },
+  {
+    "allowed_templates": [
+      "INGRESS_DIAGNOSE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0205",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "why ingress not routing?"
+  },
+  {
+    "allowed_templates": [
+      "INGRESS_DIAGNOSE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0206",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "ingress troubleshooting report"
+  },
+  {
+    "allowed_templates": [
+      "INGRESS_DIAGNOSE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0207",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "check ingress backend health"
+  },
+  {
+    "allowed_templates": [
+      "INGRESS_DIAGNOSE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0208",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "ingress warning summary"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "DNS_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0209",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "dns diagnose"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "DNS_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0210",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "is coredns healthy?"
+  },
+  {
+    "allowed_templates": [
+      "DNS_DIAGNOSE",
+      "POD_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0211",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "dns issues in cluster"
+  },
+  {
+    "allowed_templates": [
+      "DNS_DIAGNOSE",
+      "TOP_WARNINGS_EVENTS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0212",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "coredns warning events"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "DNS_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0213",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "dns health check"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "NETWORKPOLICY_IMPACT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0214",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "networkpolicy impact summary"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "NETWORKPOLICY_IMPACT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0215",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any networkpolicy blocking traffic?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "NETWORKPOLICY_IMPACT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0216",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "network policy overview"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "NETWORKPOLICY_IMPACT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0217",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show policies and potential blocks"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "NETWORKPOLICY_IMPACT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0218",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "netpol diagnostics"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "LB_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0219",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "loadbalancer pending diagnose"
+  },
+  {
+    "allowed_templates": [
+      "LB_PENDING_DIAGNOSE",
+      "SERVICES_WITHOUT_ENDPOINTS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0220",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "which loadbalancer services are pending?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "LB_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0221",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "lb external ip pending"
+  },
+  {
+    "allowed_templates": [
+      "LB_PENDING_DIAGNOSE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0222",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "service loadbalancer not assigned"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "LB_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "networking",
+    "id": "q-0223",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "pending lb summary"
+  },
+  {
+    "allowed_templates": [
+      "PVC_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0224",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pvc_pending",
+    "text": "pvc pending diagnose"
+  },
+  {
+    "allowed_templates": [
+      "PVC_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0225",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pvc_pending",
+    "text": "which pvcs are pending?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "PVC_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0226",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pvc_pending",
+    "text": "storage claim pending report"
+  },
+  {
+    "allowed_templates": [
+      "PVC_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0227",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pvc_pending",
+    "text": "pvc scheduling issues"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "PVC_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0228",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pvc_pending",
+    "text": "pending pvc summary"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "PVC_PENDING_DIAGNOSE"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0229",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pvc_pending",
+    "text": "check stuck pvcs"
+  },
+  {
+    "allowed_templates": [
+      "PV_BINDING_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "storage",
+    "id": "q-0230",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pv_binding",
+    "text": "pv binding summary"
+  },
+  {
+    "allowed_templates": [
+      "PV_BINDING_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "storage",
+    "id": "q-0231",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pv_binding",
+    "text": "persistent volume status summary"
+  },
+  {
+    "allowed_templates": [
+      "PV_BINDING_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "storage",
+    "id": "q-0232",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pv_binding",
+    "text": "how many pv bound vs available?"
+  },
+  {
+    "allowed_templates": [
+      "PV_BINDING_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "storage",
+    "id": "q-0233",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pv_binding",
+    "text": "pv phase breakdown"
+  },
+  {
+    "allowed_templates": [
+      "PV_BINDING_SUMMARY"
+    ],
+    "expected_intent": "INVENTORY_LIST",
+    "group": "storage",
+    "id": "q-0234",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "pv_binding",
+    "text": "storage volume binding report"
+  },
+  {
+    "allowed_templates": [
+      "POD_DIAGNOSE",
+      "VOLUME_MOUNT_ERRORS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0235",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "volume mount errors"
+  },
+  {
+    "allowed_templates": [
+      "TOP_WARNINGS_EVENTS",
+      "VOLUME_MOUNT_ERRORS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0236",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show mount related warning events"
+  },
+  {
+    "allowed_templates": [
+      "POD_DIAGNOSE",
+      "VOLUME_MOUNT_ERRORS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0237",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "any attach detach errors?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "VOLUME_MOUNT_ERRORS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0238",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "pvc mount failures"
+  },
+  {
+    "allowed_templates": [
+      "POD_DIAGNOSE",
+      "VOLUME_MOUNT_ERRORS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "storage",
+    "id": "q-0239",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "volume error summary"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "RBAC_DENIED_HELP"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0240",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "rbac denied help"
+  },
+  {
+    "allowed_templates": [
+      "POD_DIAGNOSE",
+      "RBAC_DENIED_HELP"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0241",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "why am i forbidden on kubernetes api?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "RBAC_ACCESS_REPORT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0242",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "rbac access report"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT",
+      "PREREQUISITES_REPORT"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0243",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "prerequisites report"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "SERVICEACCOUNT_PERMISSIONS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0244",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "serviceaccount permissions report"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SECRETS_INVENTORY"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0245",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "secrets inventory"
+  },
+  {
+    "allowed_templates": [
+      "IMAGE_PULL_ERRORS"
+    ],
+    "expected_intent": "DIAGNOSE_RESOURCE",
+    "group": "security",
+    "id": "q-0246",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "image_pull_errors",
+    "text": "image pull errors summary"
+  },
+  {
+    "allowed_templates": [
+      "DIFF_RESOURCE",
+      "LIST_RESOURCE"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0247",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "diff deployment checkout between versions"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "SEMANTIC_SEARCH",
+      "WHAT_CHANGED_RESOURCE"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0248",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "what changed for deployment payment?"
+  },
+  {
+    "allowed_templates": [
+      "CONFIG_CHANGE_SUMMARY",
+      "DESCRIBE_RESOURCE"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0249",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "config change summary"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "RECENT_CHANGES_FEED"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0250",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "recent changes feed"
+  },
+  {
+    "allowed_templates": [
+      "IMAGE_PULL_ERRORS",
+      "SEMANTIC_SEARCH",
+      "SIMILAR_INCIDENTS"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0251",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "have we seen something like imagepullbackoff before?"
+  },
+  {
+    "allowed_templates": [
+      "SIMILAR_INCIDENTS",
+      "SEMANTIC_SEARCH"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0252",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "similar incidents for crashloop"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "ROOT_CAUSE_PATTERNS"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0253",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "root cause patterns this week"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "SEMANTIC_SEARCH",
+    "group": "semantic",
+    "id": "q-0254",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "runbook suggest for failedscheduling"
+  },
+  {
+    "allowed_templates": [
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0255",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "2026-02-19T10:12:30Z Warning FailedScheduling pod/demo-a 0/2 nodes are available: 1 Insufficient memory, 1 node(s) had untolerated taint. why this happening?"
+  },
+  {
+    "allowed_templates": [
+      "LOG_VALIDATE_POD",
+      "LOG_EXPLAIN"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0256",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "2026-02-19T10:12:30Z Warning FailedScheduling pod/demo-a 0/2 nodes are available: 1 Insufficient memory, 1 node(s) had untolerated taint. why this happening?\ncan you validate this pod?"
+  },
+  {
+    "allowed_templates": [
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0257",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "Error: CrashLoopBackOff restarting failed container in pod api-7d8f9"
+  },
+  {
+    "allowed_templates": [
+      "LOG_VALIDATE_POD",
+      "LOG_EXPLAIN"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0258",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "Error: CrashLoopBackOff restarting failed container in pod api-7d8f9\ncan you validate this pod?"
+  },
+  {
+    "allowed_templates": [
+      "IMAGE_PULL_ERRORS",
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0259",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "Failed to pull image \"ghcr.io/acme/app:bad\": ErrImagePull"
+  },
+  {
+    "allowed_templates": [
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD",
+      "POD_DIAGNOSE"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0260",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "Failed to pull image \"ghcr.io/acme/app:bad\": ErrImagePull\ncan you validate this pod?"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0261",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "OOMKilled container worker in pod batch-a"
+  },
+  {
+    "allowed_templates": [
+      "DESCRIBE_RESOURCE",
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0262",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "OOMKilled container worker in pod batch-a\ncan you validate this pod?"
+  },
+  {
+    "allowed_templates": [
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD",
+      "POD_DIAGNOSE"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0263",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "Liveness probe failed: HTTP probe failed with statuscode: 500"
+  },
+  {
+    "allowed_templates": [
+      "COUNT_RESOURCE",
+      "LOG_EXPLAIN",
+      "LOG_VALIDATE_POD"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0264",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "Liveness probe failed: HTTP probe failed with statuscode: 500\ncan you validate this pod?"
+  },
+  {
+    "allowed_templates": [
+      "KUBECTL_OUTPUT_EXPLAIN",
+      "LOG_EXPLAIN"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0265",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "NAME READY STATUS RESTARTS AGE\napi-1 0/1 CrashLoopBackOff 12 40m\nworker-1 1/1 Running 0 2h\nwhy broken?"
+  },
+  {
+    "allowed_templates": [
+      "KUBECTL_OUTPUT_EXPLAIN",
+      "LOG_EXPLAIN",
+      "POD_DIAGNOSE"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0266",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "kubectl get pods -A shows ImagePullBackOff for checkout-0. explain"
+  },
+  {
+    "allowed_templates": [
+      "KUBECTL_OUTPUT_EXPLAIN",
+      "LOG_EXPLAIN",
+      "POD_DIAGNOSE"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0267",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "kubectl describe pod api-1 says FailedScheduling insufficient cpu"
+  },
+  {
+    "allowed_templates": [
+      "LOG_VALIDATE_POD",
+      "YAML_REVIEW"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0268",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: api\n  namespace: demo-aiops\nspec:\n  replicas: 2\n  selector:\n    matchLabels:\n      app: api\n"
+  },
+  {
+    "allowed_templates": [
+      "LOG_VALIDATE_POD",
+      "YAML_REVIEW"
+    ],
+    "expected_intent": "EXPLAIN_ARTIFACT",
+    "group": "artifacts",
+    "id": "q-0269",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "apiVersion: v1\nkind: Service\nmetadata:\n  name: checkout\nspec:\n  selector:\n    app: checkout\n  ports:\n  - port: 80\n"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0270",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 1"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0271",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 2"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0272",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 3"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0273",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 4"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0274",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 5"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0275",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 6"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0276",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 7"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0277",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 8"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0278",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 9"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0279",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 10"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0280",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 11"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0281",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 12"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0282",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 13"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0283",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 14"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0284",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 15"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0285",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 16"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0286",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 17"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0287",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 18"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0288",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 19"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0289",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 20"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0290",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 21"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0291",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 22"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0292",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 23"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0293",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 24"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0294",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 25"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0295",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 26"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0296",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 27"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0297",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 28"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0298",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 29"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0299",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 30"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0300",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 31"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0301",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 32"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0302",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 33"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0303",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 34"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0304",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 35"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0305",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 36"
+  },
+  {
+    "allowed_templates": [
+      "NAMESPACES_WITHOUT_PODS"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0306",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "do we have any namespace that does not have pods? variant 37"
+  },
+  {
+    "allowed_templates": [
+      "LIST_RESOURCE",
+      "PODS_WITH_ANNOTATION"
+    ],
+    "expected_intent": "DERIVED",
+    "group": "misc",
+    "id": "q-0307",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "show pods with annotation team=platform variant 38"
+  },
+  {
+    "allowed_templates": [
+      "CAPABILITIES_REPORT"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0308",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "cluster capabilities report variant 39"
+  },
+  {
+    "allowed_templates": [
+      "HOWTO_GENERIC",
+      "RUNBOOK_SUGGEST"
+    ],
+    "expected_intent": "HOWTO",
+    "group": "misc",
+    "id": "q-0309",
+    "notes": "",
+    "oracle_params": {},
+    "oracle_type": "none",
+    "text": "how to debug crashloop in kubernetes variant 40"
+  }
+]

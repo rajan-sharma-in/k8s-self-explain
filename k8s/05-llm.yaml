@@ -1,0 +1,70 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ollama-data-pvc
+  namespace: demo-aiops
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 20Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: llm
+  namespace: demo-aiops
+spec:
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 0
+      maxUnavailable: 1
+  selector:
+    matchLabels:
+      app: llm
+  template:
+    metadata:
+      labels:
+        app: llm
+    spec:
+      volumes:
+        - name: ollama-data
+          persistentVolumeClaim:
+            claimName: ollama-data-pvc
+      containers:
+        - name: ollama
+          image: ollama/ollama:0.3.12
+          env:
+            - name: OLLAMA_HOST
+              value: 0.0.0.0
+            - name: OLLAMA_LLM_OPTS
+              value: "num_ctx 2048"
+          command: ["/bin/sh","-c","ollama serve & sleep 3 && ollama pull phi3.5 && tail -f /dev/null"]
+          volumeMounts:
+            - name: ollama-data
+              mountPath: /root/.ollama
+          ports:
+            - containerPort: 11434
+          resources:
+            requests:
+              cpu: 500m
+              memory: 2Gi
+            limits:
+              cpu: 2
+              memory: 8Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: llm
+  namespace: demo-aiops
+spec:
+  selector:
+    app: llm
+  ports:
+    - name: http
+      port: 11434
+      targetPort: 11434
